@@ -14,11 +14,11 @@
 <meta property="og:title" content="K-HUB | Everything Korean, One Hub">
 <meta property="og:description" content="Korean shopping, K-beauty, K-fashion, K-pop and travel links for global users.">
 <meta property="og:url" content="https://k-link.co.kr/">
-<meta property="og:image" content="https://k-hub-clr.pages.dev/assets/night.jpg">
+<meta property="og:image" content="https://k-hub-clr.pages.dev/assets/night.jpg?v=20261227">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="K-HUB | Everything Korean, One Hub">
 <meta name="twitter:description" content="Korean shopping, K-beauty, K-fashion, K-pop and travel links for global users.">
-<meta name="twitter:image" content="https://k-hub-clr.pages.dev/assets/night.jpg">
+<meta name="twitter:image" content="https://k-hub-clr.pages.dev/assets/night.jpg?v=20261227">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230F2A44'/%3E%3Ctext x='32' y='44' font-size='34' font-family='Arial' font-weight='bold' fill='white' text-anchor='middle'%3EK%3C/text%3E%3C/svg%3E">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","name":"K-HUB","url":"https://k-link.co.kr/","description":"Everything Korean, one hub. Korean shopping, K-beauty, K-fashion, K-pop and travel links for global users.","inLanguage":"en"}</script>
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
@@ -38,9 +38,6 @@ h1{font-size:clamp(36px,6vw,62px);line-height:1.08;margin:18px 0 12px;max-width:
 .search{display:flex;gap:10px;max-width:640px;margin-top:26px}
 .search input{flex:1;padding:15px 18px;border-radius:12px;border:0;font-size:16px}
 .stats{display:flex;gap:26px;margin-top:30px;flex-wrap:wrap}.stats b{font-size:26px;display:block}.stats span{font-size:13px;color:#cfe0f2}
-.timebtns{margin-top:22px;display:flex;gap:8px;flex-wrap:wrap}
-.timebtns button{background:rgba(255,255,255,.14);color:#fff;border:1px solid rgba(255,255,255,.45);border-radius:999px;padding:7px 14px;cursor:pointer;font-weight:600}
-.timebtns button.on{background:#1D6FE0;border-color:#1D6FE0}
 main{max-width:1180px;margin:auto;padding:34px 20px 70px}
 .chips{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:30px}
 .chip{background:#fff;border:1px solid #d7e1ec;border-radius:999px;padding:8px 14px;text-decoration:none;font-size:14px;font-weight:600;color:#0F2A44}
@@ -69,7 +66,7 @@ footer{background:#0F2A44;color:#cfe0f2;padding:40px 20px}
 <body>
 <header><div class="nav"><a class="logo" href="/">K-<span>HUB</span></a><div class="sp"></div><a class="link" href="#shopping">Shopping</a><a class="link" href="#beauty">K-Beauty</a><a class="link" href="#travel">Travel</a></div></header>
 <section class="hero">
-<video id="bgv" autoplay muted loop playsinline poster="https://k-hub-clr.pages.dev/assets/night.jpg"></video>
+<video id="bgv" autoplay muted loop playsinline poster="https://k-hub-clr.pages.dev/assets/night.jpg?v=20261227"></video>
 <div class="veil"></div>
 <div class="hero-in">
 <span class="chip-time" id="greet">Seoul, South Korea</span>
@@ -77,7 +74,6 @@ footer{background:#0F2A44;color:#cfe0f2;padding:40px 20px}
 <p>Korean shopping, K-beauty, K-fashion, K-pop and travel — curated links for global users, with global shipping and English support badges.</p>
 <div class="search"><input id="q" type="search" placeholder="Search Korean stores, brands, travel…" aria-label="Search links"></div>
 <div class="stats"><div><b>43</b><span>curated links</span></div><div><b>31</b><span>partner stores</span></div><div><b>8</b><span>coming soon</span></div><div><b id="clock">--:--</b><span>Seoul time now</span></div></div>
-<div class="timebtns" id="timebtns"><button data-t="morning">Morning</button><button data-t="midday">Midday</button><button data-t="evening">Evening</button><button data-t="night">Late night</button></div>
 </div></section>
 <main>
 <div class="chips"><a class="chip" href="#kpop">K-Pop & Culture</a><a class="chip" href="#beauty">K-Beauty</a><a class="chip" href="#fashion">K-Fashion</a><a class="chip" href="#shopping">Shopping</a><a class="chip" href="#travel">Travel in Korea</a><a class="chip" href="#food">Food & Grocery</a><a class="chip" href="#living">Home & Living</a><a class="chip" href="#digital">Digital & Tech</a><a class="chip" href="#books">Books & Learning</a><a class="chip" href="#health">Health & Kids</a></div>
@@ -96,15 +92,14 @@ footer{background:#0F2A44;color:#cfe0f2;padding:40px 20px}
 Affiliate disclosure: Some links on this page are affiliate links. We may earn a commission from qualifying purchases, at no extra cost to you.<br>
 © <span id="yr"></span> K-HUB. All brand names belong to their respective owners.</div></footer>
 <script>
-const V={morning:['https://k-hub-clr.pages.dev/assets/morning.mp4','https://k-hub-clr.pages.dev/assets/morning.jpg','Good morning from Seoul'],midday:['https://k-hub-clr.pages.dev/assets/midday.mp4','https://k-hub-clr.pages.dev/assets/midday.jpg','Seoul in the daytime'],evening:['https://k-hub-clr.pages.dev/assets/evening.mp4','https://k-hub-clr.pages.dev/assets/evening.jpg','Seoul at sunset'],night:['https://k-hub-clr.pages.dev/assets/night.mp4','https://k-hub-clr.pages.dev/assets/night.jpg','Seoul after dark']};
+const V={morning:['https://k-hub-clr.pages.dev/assets/morning.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/morning.jpg?v=20261227','Good morning from Seoul'],midday:['https://k-hub-clr.pages.dev/assets/midday.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/midday.jpg?v=20261227','Seoul in the daytime'],evening:['https://k-hub-clr.pages.dev/assets/evening.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/evening.jpg?v=20261227','Seoul at sunset'],night:['https://k-hub-clr.pages.dev/assets/night.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/night.jpg?v=20261227','Seoul after dark']};
 function seoulHour(){return parseInt(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',hour12:false}).format(new Date()),10)%24}
 function period(h){return h>=5&&h<11?'morning':h>=11&&h<17?'midday':h>=17&&h<22?'evening':'night'}
 const vid=document.getElementById('bgv');
-function setBg(t){const v=V[t];vid.poster=v[1];if(!vid.src.endsWith(v[0])){vid.src=v[0];vid.play().catch(()=>{})}document.getElementById('greet').textContent=v[2]+' · Seoul, South Korea';document.querySelectorAll('#timebtns button').forEach(b=>b.classList.toggle('on',b.dataset.t===t))}
+function setBg(t){const v=V[t];vid.poster=v[1];if(!vid.src.endsWith(v[0])){vid.src=v[0];vid.play().catch(()=>{})}document.getElementById('greet').textContent=v[2]+' · Seoul, South Korea'}
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData)){vid.removeAttribute('autoplay');vid.poster=V[period(seoulHour())][1]}else setBg(period(seoulHour()));
-document.querySelectorAll('#timebtns button').forEach(b=>b.onclick=()=>setBg(b.dataset.t));
 function clock(){document.getElementById('clock').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}
-clock();setInterval(clock,30000);document.getElementById('yr').textContent=new Date().getFullYear();
+clock();setInterval(clock,30000);let curPeriod=period(seoulHour());setInterval(()=>{const t=period(seoulHour());if(t!==curPeriod){curPeriod=t;if(!(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData)))setBg(t);else vid.poster=V[t][1]}},60000);document.getElementById('yr').textContent=new Date().getFullYear();
 const q=document.getElementById('q');
 q.addEventListener('input',()=>{const s=q.value.trim().toLowerCase();document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hidden',!!s&&!c.dataset.name.includes(s)));document.querySelectorAll('.cat').forEach(sec=>{const any=[...sec.querySelectorAll('.card')].some(c=>!c.classList.contains('hidden'));sec.classList.toggle('hidden',!!s&&!any)})});
 let favs=JSON.parse(localStorage.getItem('khub-favs')||'[]');
