@@ -69,11 +69,11 @@ footer{background:#0F2A44;color:#cfe0f2;padding:40px 20px}
 <video id="bgv" autoplay muted loop playsinline poster="https://k-hub-clr.pages.dev/assets/night.jpg?v=20261227"></video>
 <div class="veil"></div>
 <div class="hero-in">
-<span class="chip-time" id="greet">Seoul, South Korea</span>
+<span class="chip-time">Seoul, South Korea</span>
 <h1>Everything Korean, one hub.</h1>
 <p>Korean shopping, K-beauty, K-fashion, K-pop and travel — curated links for global users, with global shipping and English support badges.</p>
 <div class="search"><input id="q" type="search" placeholder="Search Korean stores, brands, travel…" aria-label="Search links"></div>
-<div class="stats"><div><b>43</b><span>curated links</span></div><div><b>31</b><span>partner stores</span></div><div><b>8</b><span>coming soon</span></div><div><b id="clock">--:--</b><span>Seoul time now</span></div></div>
+<div class="stats"><div><b>43</b><span>curated links</span></div><div><b>31</b><span>partner stores</span></div><div><b>8</b><span>coming soon</span></div></div>
 </div></section>
 <main>
 <div class="chips"><a class="chip" href="#kpop">K-Pop & Culture</a><a class="chip" href="#beauty">K-Beauty</a><a class="chip" href="#fashion">K-Fashion</a><a class="chip" href="#shopping">Shopping</a><a class="chip" href="#travel">Travel in Korea</a><a class="chip" href="#food">Food & Grocery</a><a class="chip" href="#living">Home & Living</a><a class="chip" href="#digital">Digital & Tech</a><a class="chip" href="#books">Books & Learning</a><a class="chip" href="#health">Health & Kids</a></div>
@@ -92,14 +92,13 @@ footer{background:#0F2A44;color:#cfe0f2;padding:40px 20px}
 Affiliate disclosure: Some links on this page are affiliate links. We may earn a commission from qualifying purchases, at no extra cost to you.<br>
 © <span id="yr"></span> K-HUB. All brand names belong to their respective owners.</div></footer>
 <script>
-const V={morning:['https://k-hub-clr.pages.dev/assets/morning.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/morning.jpg?v=20261227','Good morning from Seoul'],midday:['https://k-hub-clr.pages.dev/assets/midday.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/midday.jpg?v=20261227','Seoul in the daytime'],evening:['https://k-hub-clr.pages.dev/assets/evening.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/evening.jpg?v=20261227','Seoul at sunset'],night:['https://k-hub-clr.pages.dev/assets/night.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/night.jpg?v=20261227','Seoul after dark']};
+const V={morning:['https://k-hub-clr.pages.dev/assets/morning.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/morning.jpg?v=20261227'],midday:['https://k-hub-clr.pages.dev/assets/midday.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/midday.jpg?v=20261227'],evening:['https://k-hub-clr.pages.dev/assets/evening.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/evening.jpg?v=20261227'],night:['https://k-hub-clr.pages.dev/assets/night.mp4?v=20261227','https://k-hub-clr.pages.dev/assets/night.jpg?v=20261227']};
 function seoulHour(){return parseInt(new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',hour12:false}).format(new Date()),10)%24}
 function period(h){return h>=5&&h<11?'morning':h>=11&&h<17?'midday':h>=17&&h<22?'evening':'night'}
 const vid=document.getElementById('bgv');
-function setBg(t){const v=V[t];vid.poster=v[1];if(!vid.src.endsWith(v[0])){vid.src=v[0];vid.play().catch(()=>{})}document.getElementById('greet').textContent=v[2]+' · Seoul, South Korea'}
+function setBg(t){const v=V[t];vid.poster=v[1];if(!vid.src.endsWith(v[0])){vid.src=v[0];vid.play().catch(()=>{})}}
 if(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData)){vid.removeAttribute('autoplay');vid.poster=V[period(seoulHour())][1]}else setBg(period(seoulHour()));
-function clock(){document.getElementById('clock').textContent=new Intl.DateTimeFormat('en-GB',{timeZone:'Asia/Seoul',hour:'2-digit',minute:'2-digit',hour12:false}).format(new Date())}
-clock();setInterval(clock,30000);let curPeriod=period(seoulHour());setInterval(()=>{const t=period(seoulHour());if(t!==curPeriod){curPeriod=t;if(!(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData)))setBg(t);else vid.poster=V[t][1]}},60000);document.getElementById('yr').textContent=new Date().getFullYear();
+let curPeriod=period(seoulHour());setInterval(()=>{const t=period(seoulHour());if(t!==curPeriod){curPeriod=t;if(!(matchMedia('(prefers-reduced-motion: reduce)').matches||(navigator.connection&&navigator.connection.saveData)))setBg(t);else vid.poster=V[t][1]}},60000);document.getElementById('yr').textContent=new Date().getFullYear();
 const q=document.getElementById('q');
 q.addEventListener('input',()=>{const s=q.value.trim().toLowerCase();document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hidden',!!s&&!c.dataset.name.includes(s)));document.querySelectorAll('.cat').forEach(sec=>{const any=[...sec.querySelectorAll('.card')].some(c=>!c.classList.contains('hidden'));sec.classList.toggle('hidden',!!s&&!any)})});
 let favs=JSON.parse(localStorage.getItem('khub-favs')||'[]');
